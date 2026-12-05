@@ -9141,3 +9141,6 @@ date,repository,stars,daily_change,observation
 2026-12-04,conda/conda,7565,2,snapshot
 2026-12-04,mamba-org/mamba,8133,1,snapshot
 2026-12-04,prefix-dev/pixi,8032,2,snapshot
+2026-12-05,conda/conda,7563,-2,snapshot
+2026-12-05,mamba-org/mamba,8132,-1,snapshot
+2026-12-05,prefix-dev/pixi,8037,5,snapshot
